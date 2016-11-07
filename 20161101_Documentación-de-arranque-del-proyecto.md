@@ -77,10 +77,10 @@ Cambio de propietario de un vehículo
 Cada uno de estos requisitos funcionales, en nuestro proyecto, dará lugar a una iteración que dará como resultado cada uno de los componentes y que supondrá un esfuerzo de 64 horas de trabajo, repartidas entre los miembros del equipo según sus roles específicos, estableciendo una división del tiempo en fracciones de medio día en las que cada uno de los miembros estará dedicado a una y solo una tarea. El esfuerzo estará repartido del siguiente modo:
 
 
-Captura de Requisitos: 8 horas
-Análisis de Requisitos: 8 horas
-Diseño del sistema: 8 horas
-Implementación: 40 horas
+- Captura de Requisitos: 8 horas
+- Análisis de Requisitos: 8 horas
+- Diseño del sistema: 8 horas
+- Implementación: 40 horas
 
 
 
