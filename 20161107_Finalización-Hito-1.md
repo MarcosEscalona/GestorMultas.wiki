@@ -30,6 +30,6 @@ x
 
 ## Testing
 
-x
+No se va a efectuar testing en este punto del proyecto por no estar aún cualificados para ello.
 
 
