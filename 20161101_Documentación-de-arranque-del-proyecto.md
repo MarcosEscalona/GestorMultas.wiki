@@ -106,7 +106,8 @@ En cuanto al presupuesto destinado al proyecto, teniendo en cuenta los precios p
 
 Nuestro proyecto, en su elaboración, seguirá el siguiente esquema:
 
-![](https://drive.google.com/file/d/0B8o_uYaEAyH0OHlxaHVfMTRDV2s/view?usp=sharing)
+![AQUÍ EL DIAGRAMA IECT](https://drive.google.com/file/d/0B8o_uYaEAyH0OHlxaHVfMTRDV2s/view?usp=sharing)
 
+Como puede verse, no se considerará funcional hasta finalizada la iteración 4 y no se considerará una versión "release" hasta el final de la iteración N.
 
-Se irá agregando información detallada de cada una de las iteraciones.
+Se irá agregando, en esta misma Wiki, información detallada de cada una de las iteraciones y de cualquier aspecto relacionado con el proyecto
