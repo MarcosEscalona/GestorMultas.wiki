@@ -106,7 +106,7 @@ En cuanto al presupuesto destinado al proyecto, teniendo en cuenta los precios p
 
 Nuestro proyecto, en su elaboración, seguirá el siguiente esquema:
 
-![AQUÍ EL DIAGRAMA IECT](https://lh5.googleusercontent.com/t4623MylYwuFKqERx3HBgEuqWRk-b3w1QkHp2Ri34Y_KmKAC_6jKSlPmBHlujCTh70uABxLA5zm_JnE=w1366-h638-rw)
+![AQUÍ EL DIAGRAMA IECT](https://lh4.googleusercontent.com/dIZQMG0gR3QEM7smnih6PJBKzsm-8KwxRlx-JskeyG0oayDdQx0ydioqicJwmA3ctBuytwAbNgaJXU8=w1366-h635)
 
 Como puede verse, no se considerará funcional hasta finalizada la iteración 4 y no se considerará una versión "release" hasta el final de la iteración N.
 
