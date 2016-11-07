@@ -60,7 +60,7 @@ Asumimos, además, que la tasa de rendimiento será del 100% mientras que la de 
 Existirá una iteración 0 o de arranque del proyecto con un esfuerzo estimado de 128 horas, que será asumida por los 4 miembros del equipo de trabajo durante 4 días a jornada completa, hasta sumar esas 128 horas de trabajo. Su coste será de 1000 €. Además, al finalizar, existe, una iteración N, de cierre del proyecto, de 160 horas de trabajo a asumir también por todos los miembros del equipo.
 
 
-Para poder completar la planificación, analizamos los requisitos solicitados por la DGT, estableciendo los siguientes 4 requisitos funcionales, que serán implementados en el mismo orden que aparecen:
+Para poder completar la planificación, analizamos los requisitos solicitados por la DGT, estableciendo los siguientes 4 requisitos funcionales:
 
 
 
@@ -74,8 +74,11 @@ Pago de sanción y detracción de puntos para una determinada sanción
 RF4
 Cambio de propietario de un vehículo
 
+Una vez tenemos los requisitos funcionales de nuestro sistema, esbozamos un primer diagrama de casos de uso:
 
+![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/casosUsoTotal.png)
 
+Y decidimos que el orden de implementación será el mismo que en el que aparecen dados, pues lo consideramos el más lógico, capturando la foto del radar en primer lugar, identificando el conductor, dando la sanción por pagada y los puntos por detraídos. Estos tres primeros requisitos creemos que deben ir en este orden. En cuanto al cuarto requisito, decidimos arbitrariamente que vaya en último lugar.
 
 Cada uno de estos requisitos funcionales, en nuestro proyecto, dará lugar a una iteración que dará como resultado cada uno de los componentes y que supondrá un esfuerzo de 64 horas de trabajo, repartidas entre los miembros del equipo según sus roles específicos, estableciendo una división del tiempo en fracciones de medio día en las que cada uno de los miembros estará dedicado a una y solo una tarea. El esfuerzo estará repartido del siguiente modo:
 
