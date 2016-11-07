@@ -94,7 +94,7 @@ La fecha de arranque del proyecto es el 24 de octubre, mientras que el cierre es
 Desglosada por hitos y tareas específicas dentro de cada uno de los hitos, la planificación del proyecto quedaría del siguiente modo:
 
 
-![AQUÍ LA PLANIFICACIÓN TEMPORAL](https://drive.google.com/file/d/0B8o_uYaEAyH0NVNSUDMyQncyY2M/view?usp=sharing)
+![AQUÍ LA PLANIFICACIÓN TEMPORAL](https://lh5.googleusercontent.com/hfc-Ea-d2IBD0cqswsGqNr3hTCKHyMfBl5McUuJ-QwrhWZiZYKBFBDkFPSfJlbL7aTA3vj7ggqe-4aw=w1366-h638)
 
 
 En cuanto al presupuesto destinado al proyecto, teniendo en cuenta los precios por hora establecidos para cada uno de los roles y el coste de las iteraciones 0 y N, será el siguiente:
