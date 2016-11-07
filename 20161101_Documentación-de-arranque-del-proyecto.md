@@ -100,7 +100,7 @@ Desglosada por hitos y tareas específicas dentro de cada uno de los hitos, la p
 En cuanto al presupuesto destinado al proyecto, teniendo en cuenta los precios por hora establecidos para cada uno de los roles y el coste de las iteraciones 0 y N, será el siguiente:
 
 
-![AQUÍ EL PRESUPUESTO](https://lh3.googleusercontent.com/vumOh6779D0wO9LKYYjnV0W3P2_9SYSNU1_-Ju57tK8MzdGJ7erY3HxRRveZ8yo3bvtLH9VY40bonWs=w1366-h638)
+![AQUÍ EL PRESUPUESTO](https://lh5.googleusercontent.com/NRIa4jx-xHhq6lrAubqZTWt1MekFPsA8ytpoCPi1yO0nUiKQnC8ssMJyvPrGlHF2RBXnLtnOCYVRBeo=w1366-h635)
 
 ## Diagrama de fases del proyecto
 
