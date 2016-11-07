@@ -26,6 +26,9 @@ Proceso de Implementación de Software: la codificación necesaria para cumplir 
 
 Proceso de Integración de Software: integración consistente de todos los componentes para generar una herramienta que satisfaga las necesidades del cliente.
 
+## Arquitectura base de nuestro sistema
+
+Será una aplicación de tipo monolítica considerada como un solo sistema, de tal modo que se simplifique el diseño manteniendo la funcionalidad, con el consiguiente ahorro de costes.
 
 ## Personas, roles y salarios/hora
 
