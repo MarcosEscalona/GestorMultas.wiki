@@ -28,7 +28,7 @@ Proceso de Integración de Software: integración consistente de todos los compo
 
 ## Arquitectura base de nuestro sistema
 
-Será una aplicación de tipo monolítica considerada como un solo sistema, de tal modo que se simplifique el diseño manteniendo la funcionalidad, con el consiguiente ahorro de costes.
+Será una aplicación de tipo monolítica considerada como un solo sistema, de tal modo que se simplifique el diseño manteniendo la funcionalidad, con el consiguiente ahorro de costes. Se implementará en JAVA.
 
 ## Personas, roles y salarios/hora
 
