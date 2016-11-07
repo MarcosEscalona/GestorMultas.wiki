@@ -102,5 +102,11 @@ En cuanto al presupuesto destinado al proyecto, teniendo en cuenta los precios p
 
 ![AQUÍ EL PRESUPUESTO](https://drive.google.com/open?id=0B8o_uYaEAyH0STdOYW9sa3hDMFk)
 
+## Diagrama de fases del proyecto
+
+Nuestro proyecto, en su elaboración, seguirá el siguiente esquema:
+
+![](https://drive.google.com/file/d/0B8o_uYaEAyH0OHlxaHVfMTRDV2s/view?usp=sharing)
+
 
 Se irá agregando información detallada de cada una de las iteraciones.
