@@ -1,8 +1,9 @@
-Proyecto
+# Proyecto
+
 Nos ha sido encargado, por parte de la DGT, el desarrollo de un sistema de control y gestión de las multas por exceso de velocidad que sean detectadas por los radares situados en las carreteras. Estos radares enviarán los datos pertinentes para que se pueda proceder, en primer lugar, a la apertura del correspondiente expediente, y, posteriormente a generar la correspondiente sanción al conductor así como reflejar el pago de la sanción cuando proceda. Además, el sistema debe permitir el cambio de propietario de un vehículo. 
 
 
-Procesos Específicos del Software a desarrollar
+## Procesos Específicos del Software a desarrollar
 
 
 Dentro del proceso de implementación del software para llevar a cabo nuestro proyecto, distinguiremos las siguientes acciones, que marcarán la distribución temporal y por roles de los recursos materiales y humanos destinados al proyecto:
@@ -26,7 +27,7 @@ Proceso de Implementación de Software: la codificación necesaria para cumplir 
 Proceso de Integración de Software: integración consistente de todos los componentes para generar una herramienta que satisfaga las necesidades del cliente.
 
 
-Personas, roles y salarios/hora
+## Personas, roles y salarios/hora
 
 
 Tal y como quedó acordado en la reunión nº 002 de SpartSoft, el personal con el que vamos a afrontar el proyecto es el siguiente:
@@ -38,7 +39,7 @@ Tal y como quedó acordado en la reunión nº 002 de SpartSoft, el personal con 
 - P4: Carlos López Nieto, Requisitos (40 € / h) y Testing (20 € / h)
 
 
-Planificación
+## Planificación
 
 
 Se opta por un calendario en el que se trabaja a jornada completa de lunes a viernes, respetando los descansos de fin de semana y festivos.
@@ -90,13 +91,13 @@ La fecha de arranque del proyecto es el 24 de octubre, mientras que el cierre es
 Desglosada por hitos y tareas específicas dentro de cada uno de los hitos, la planificación del proyecto quedaría del siguiente modo:
 
 
-
+![](https://drive.google.com/open?id=0B8o_uYaEAyH0NVNSUDMyQncyY2M)
 
 
 En cuanto al presupuesto destinado al proyecto, teniendo en cuenta los precios por hora establecidos para cada uno de los roles y el coste de las iteraciones 0 y N, será el siguiente:
 
 
-
+![](https://drive.google.com/open?id=0B8o_uYaEAyH0STdOYW9sa3hDMFk)
 
 
 Se irá agregando información detallada de cada una de las iteraciones.
