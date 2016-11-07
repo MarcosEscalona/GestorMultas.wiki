@@ -94,19 +94,19 @@ La fecha de arranque del proyecto es el 24 de octubre, mientras que el cierre es
 Desglosada por hitos y tareas específicas dentro de cada uno de los hitos, la planificación del proyecto quedaría del siguiente modo:
 
 
-![AQUÍ LA PLANIFICACIÓN TEMPORAL](https://lh5.googleusercontent.com/PGPN5j9HK794eaVzQUNJL_lI8gCwvpVru2B51tKQzNpPLD3ANv9r79J6lZRZDc52WXcL1k2twMimD_M=w1366-h635)
+![AQUÍ LA PLANIFICACIÓN TEMPORAL](https://sites.google.com/site/spartsoftisoft/20161101_imagen1.png)
 
 
 En cuanto al presupuesto destinado al proyecto, teniendo en cuenta los precios por hora establecidos para cada uno de los roles y el coste de las iteraciones 0 y N, será el siguiente:
 
 
-![AQUÍ EL PRESUPUESTO](https://lh5.googleusercontent.com/NRIa4jx-xHhq6lrAubqZTWt1MekFPsA8ytpoCPi1yO0nUiKQnC8ssMJyvPrGlHF2RBXnLtnOCYVRBeo=w1366-h635)
+![AQUÍ EL PRESUPUESTO](https://sites.google.com/site/spartsoftisoft/20161101_imagen2.png)
 
 ## Diagrama de fases del proyecto
 
 Nuestro proyecto, en su elaboración, seguirá el siguiente esquema:
 
-![AQUÍ EL DIAGRAMA IECT](https://lh4.googleusercontent.com/dIZQMG0gR3QEM7smnih6PJBKzsm-8KwxRlx-JskeyG0oayDdQx0ydioqicJwmA3ctBuytwAbNgaJXU8=w1366-h635)
+![AQUÍ EL DIAGRAMA IECT](https://sites.google.com/site/spartsoftisoft/20161101_imagen3.png)
 
 Como puede verse, no se considerará funcional hasta finalizada la iteración 4 y no se considerará una versión "release" hasta el final de la iteración N.
 
