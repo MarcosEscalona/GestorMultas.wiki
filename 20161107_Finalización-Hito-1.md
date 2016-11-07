@@ -26,10 +26,16 @@ Nuestro diseño queda plasmado en el siguiente Diagrama de Clases:
 
 ## Implementación
 
-x
+Para llevar a cabo la implementación se toma la decisión de utilizar XAMPP como Sistema Gestor de Base de Datos (SGBD), dado que se trata de una plataforma de software libre y, por tanto, no nos hará incurrir en costes adicionales. Para ello, en nuestros equipos de desarrollo debemos instalar la propia aplicación XAMPP y activar el servidor MySQL, añadiendo a nuestro proyecto la bibloiteca correspondiente. La conexión con la BBDD se hará en la clase principal de la aplicación.
+
+Se efectúa la implementación en plazo de acuerdo al calendario establecido.
 
 ## Testing
 
 No se va a efectuar testing en este punto del proyecto por no estar aún cualificados para ello.
+
+# Conclusión
+
+Se ha efectuado el cierre del Hito 1 en plazo.
 
 
