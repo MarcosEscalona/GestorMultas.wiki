@@ -4,15 +4,25 @@ Hoy, 7 de noviembre de 2016, se ha procedido a subir al sitio del proyecto en Gi
 
 ## Captura de Requisitos
 
-x
+En esta primera iteración se va a satisfacer el RF1, consistente en posiblitar la apertura de expediente a partir de aquellas fotografías que sean susceptibles de incoar expediente sancionador.
+
+Según la descripción del cliente, como parte de este requisito será necesario:
+
+- Que existan vehiculos
+- Que existan radares que envíen imágenes
+
 
 ## Análisis de Requisitos
 
-x
+Una vez realizado el análisis de los requisitos capturados, producimos el siguiente diagrama de Casos de Uso
+
+AQUÍ EL DIAGRAMA DE CASOS DE USO
 
 ## Diseño
 
-x
+Nuestro diseño queda plasmado en el siguiente Diagrama de Clases:
+
+
 
 ## Implementación
 
