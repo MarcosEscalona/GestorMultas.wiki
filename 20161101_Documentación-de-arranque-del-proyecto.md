@@ -94,13 +94,13 @@ La fecha de arranque del proyecto es el 24 de octubre, mientras que el cierre es
 Desglosada por hitos y tareas específicas dentro de cada uno de los hitos, la planificación del proyecto quedaría del siguiente modo:
 
 
-![](https://drive.google.com/open?id=0B8o_uYaEAyH0NVNSUDMyQncyY2M)
+![Planificación temporal](https://drive.google.com/open?id=0B8o_uYaEAyH0NVNSUDMyQncyY2M)
 
 
 En cuanto al presupuesto destinado al proyecto, teniendo en cuenta los precios por hora establecidos para cada uno de los roles y el coste de las iteraciones 0 y N, será el siguiente:
 
 
-![](https://drive.google.com/open?id=0B8o_uYaEAyH0STdOYW9sa3hDMFk)
+![Presupuesto del proyecto](https://drive.google.com/open?id=0B8o_uYaEAyH0STdOYW9sa3hDMFk)
 
 
 Se irá agregando información detallada de cada una de las iteraciones.
