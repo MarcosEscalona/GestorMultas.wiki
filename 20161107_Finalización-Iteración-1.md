@@ -36,6 +36,6 @@ No se va a efectuar testing en este punto del proyecto por no estar aún cualifi
 
 # Conclusión
 
-Se ha efectuado el cierre del Hito 1 en plazo.
+Se ha efectuado el cierre de la iteración 1 en plazo.
 
 
