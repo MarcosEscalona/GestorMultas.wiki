@@ -1,6 +1,6 @@
-# Iteración 1: Apertura de expediente
+# Iteración 2: Asignación de Sanción a Conductor
 
-Hoy, 7 de noviembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la primera iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
+Hoy, 21 de noviembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la segunda iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
 
 ## Captura de Requisitos
 
