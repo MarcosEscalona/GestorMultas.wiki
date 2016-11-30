@@ -4,12 +4,12 @@ Hoy, 21 de noviembre de 2016, se ha procedido a subir al sitio del proyecto en G
 
 ## Captura de Requisitos
 
-En esta primera iteración se va a satisfacer el RF1, consistente en posiblitar la apertura de expediente a partir de aquellas fotografías que sean susceptibles de incoar expediente sancionador.
+En esta segunda iteración se va a satisfacer el RF2, consistente en la asignación de una determinada sanción a un determinado conductor
 
 Según la descripción del cliente, como parte de este requisito será necesario:
 
-- Que existan vehiculos
-- Que existan radares que envíen imágenes
+- Que existan sanciones
+- Que existan conductores
 
 
 ## Análisis de Requisitos
@@ -26,9 +26,7 @@ Nuestro diseño queda plasmado en el siguiente Diagrama de Clases:
 
 ## Implementación
 
-Para llevar a cabo la implementación se toma la decisión de utilizar XAMPP como Sistema Gestor de Base de Datos (SGBD), dado que se trata de una plataforma de software libre y, por tanto, no nos hará incurrir en costes adicionales. Para ello, en nuestros equipos de desarrollo debemos instalar la propia aplicación XAMPP y activar el servidor MySQL, añadiendo a nuestro proyecto la bibloiteca correspondiente. La conexión con la BBDD se hará en la clase principal de la aplicación.
 
-Se efectúa la implementación en plazo de acuerdo al calendario establecido.
 
 ## Testing
 
@@ -36,4 +34,8 @@ No se va a efectuar testing en este punto del proyecto por no estar aún cualifi
 
 # Conclusión
 
-Se ha efectuado el cierre de la iteración 1 en plazo.
+Se ha efectuado el cierre de la iteración 2 fuera de plazo, se ha producido el día 21 cuando estaba prevista para el día 14. Los factores que han motivado este retraso en la planificación han sido:
+
+- Demora hasta poder conseguir una reunión con nuestro consultor especializado
+- Sobrecarga de trabajo en la empresa (necesidad de atender a otros proyectos urgentes como "Examen de Inteligentes".
+- Comunicación por parte de la DGT de aplazamiento de fecha exigida de cierre del proyecto, pasando del 25 de noviembre al 2 de diciembre
