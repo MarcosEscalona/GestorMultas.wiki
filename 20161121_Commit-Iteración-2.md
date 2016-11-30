@@ -1,1 +1,1 @@
-Ya está subido a GitHub el commit correspondiente a la Iteración 2 (Asignación Sanción a Conductor)
+Ya está subido a GitHub el commit correspondiente a la Iteración 2 (Asignación Sanción a Conductor).
