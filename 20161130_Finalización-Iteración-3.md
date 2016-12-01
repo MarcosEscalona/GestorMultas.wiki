@@ -14,13 +14,13 @@ Según la descripción del cliente, como parte de este requisito será necesario
 
 Una vez realizado el análisis de los requisitos capturados, producimos el siguiente diagrama de Casos de Uso
 
-![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/Iteracion2_casosdeuso.jpg)
+![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/iteracion3CASOSUSO.jpg)
 
 ## Diseño
 
-Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incremental pues incluye también aquellos artefactos creados en la iteración 1, necesarios para el desarrollo de nuestro proyecto:
+Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incremental pues incluye también aquellos artefactos creados en la iteración 1 y la iteración 2, necesarios para el desarrollo de nuestro proyecto:
 
-![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/iteracion2_clases.jpg)
+![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/iteracion3CLASES.jpg)
 
 ## Implementación
 
