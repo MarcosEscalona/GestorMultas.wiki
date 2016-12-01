@@ -1,16 +1,14 @@
-# Iteración 2: Asignación de Sanción a Conductor
+# Iteración 3: Pago de Sanción
 
-Hoy, 21 de noviembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la segunda iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
+Hoy, 30 de noviembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la segunda iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
 
 ## Captura de Requisitos
 
-En esta segunda iteración se va a satisfacer el RF2, consistente en la asignación de una determinada sanción a un determinado conductor
+En esta tercera iteración se va a satisfacer el RF3, consistente en el marcado de una sanción como pagada
 
 Según la descripción del cliente, como parte de este requisito será necesario:
 
-- Que existan sanciones
-- Que existan conductores
-
+- Que existan sanciones y se conozca su importe
 
 ## Análisis de Requisitos
 
@@ -38,8 +36,7 @@ No se va a efectuar testing en este punto del proyecto por no estar aún cualifi
 
 # Conclusión
 
-Se ha efectuado el cierre de la iteración 2 fuera de plazo, se ha producido el día 21 cuando estaba prevista para el día 14. Los factores que han motivado este retraso en la planificación han sido:
+Se ha efectuado el cierre de la iteración 3 fuera de plazo, se ha producido el día 30 cuando estaba prevista para el día 21. Los factores que han motivado este retraso en la planificación han sido:
 
-- Demora hasta poder conseguir una reunión con nuestro consultor especializado
-- Sobrecarga de trabajo en la empresa (necesidad de atender a otros proyectos urgentes como "Examen de Inteligentes".
-- Comunicación por parte de la DGT de aplazamiento de fecha exigida de cierre del proyecto, pasando del 25 de noviembre al 2 de diciembre
+- Sobrecarga de trabajo en la empresa (necesidad de atender a otros proyectos urgentes como "Examen de ISO").
+- Comunicación por parte de la DGT de aplazamiento de fecha exigida de cierre del proyecto, pasando del 2 de diciembre al 9 de diciembre.
