@@ -30,6 +30,7 @@ Para desarrollar la implementación de la iteración, actuamos de la siguiente m
 - En la capa de Dominio, añadimos la clase Dominio_PagodeSancion
 - En Presentación, se agrega la nueva clase Presentacion_PagarSancion
 
+
 ## Testing
 
 No se va a efectuar testing en este punto del proyecto por no estar aún cualificados para ello.
