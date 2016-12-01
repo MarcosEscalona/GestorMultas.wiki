@@ -24,11 +24,11 @@ Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incr
 
 ## Implementación
 
-Para desarrollar la implementación de la iteración, actuamos de la siguiente manera en nuestro modelo multicapa:
+Para desarrollar la implementación de la iteración, actuamos de la siguiente manera en nuestro modelo multicapa incremental:
 
-- En la capa de Presentación, añadimos nueva clase (Presentacion_CrearSancion) y renombramos AppDGT a Presentacion_VerActividad por coherencia del código.
-- En la capa de Dominio, añadimos las clases Conductor, Dominio_CreacionDeSancion, Expediente y Sancion
-- En Persistencia, actualizamos ConectorBBDD a la versión 1.1.0
+- Se adapta la clase ConectorBBDD según la especificación dada, llegando a una nueva versión 1.2.0
+- En la capa de Dominio, añadimos la clase Dominio_PagodeSancion
+- En Presentación, se agrega la nueva clase Presentacion_PagarSancion
 
 ## Testing
 
