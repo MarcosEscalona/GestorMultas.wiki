@@ -18,7 +18,7 @@ Una vez realizado el análisis de los requisitos capturados, producimos el sigui
 
 ## Diseño
 
-Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incremental pues incluye también aquellos artefactos creados en la iteración 1 y la iteración 2, necesarios para el desarrollo de nuestro proyecto:
+Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incremental pues incluye también aquellos artefactos creados en las iteraciones 1, 2 y 3, necesarios para el desarrollo de nuestro proyecto:
 
 ![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/iteracion3CLASES.jpg)
 
@@ -26,8 +26,9 @@ Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incr
 
 Para desarrollar la implementación de la iteración, actuamos de la siguiente manera en nuestro modelo multicapa incremental:
 
-
-
+- Actualizamos ConectorBBDD a la nueva versión 1.3.0
+- Creamos clase Dominio_CambioPropietarioVeh en la capa de Dominio.
+- Creamos clase Presentacion_CambioPropietario en la capa de Presentacion.
 
 ## Testing
 
