@@ -8,7 +8,7 @@ En esta cuarta iteración se va a satisfacer el RF4, consistente en posibilitar 
 
 Según la descripción del cliente, como parte de este requisito será necesario:
 
-- Que existan sanciones y se conozca su importe
+- Que existan vehículos.
 
 ## Análisis de Requisitos
 
@@ -26,9 +26,7 @@ Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incr
 
 Para desarrollar la implementación de la iteración, actuamos de la siguiente manera en nuestro modelo multicapa incremental:
 
-- Se adapta la clase ConectorBBDD según la especificación dada, llegando a una nueva versión 1.2.0
-- En la capa de Dominio, añadimos la clase Dominio_PagodeSancion
-- En Presentación, se agrega la nueva clase Presentacion_PagarSancion
+
 
 
 ## Testing
@@ -37,7 +35,4 @@ No se va a efectuar testing en este punto del proyecto por no estar aún cualifi
 
 # Conclusión
 
-Se ha efectuado el cierre de la iteración 3 fuera de plazo, se ha producido el día 30 cuando estaba prevista para el día 21. Los factores que han motivado este retraso en la planificación han sido:
-
-- Sobrecarga de trabajo en la empresa (necesidad de atender a otros proyectos urgentes como "Examen de ISO").
-- Comunicación por parte de la DGT de aplazamiento de fecha exigida de cierre del proyecto, pasando del 2 de diciembre al 9 de diciembre.
+Debido a la sobrecarga de trabajo que se viene soportando en la empresa, se realiza el commit con fecha 5 de diciembre, en lugar de realizarse, tal y como estaba previsto, el 28 de noviembre.
