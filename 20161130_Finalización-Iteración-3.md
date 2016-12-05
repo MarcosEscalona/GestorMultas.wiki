@@ -1,6 +1,6 @@
 # Iteración 3: Pago de Sanción
 
-Hoy, 30 de noviembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la segunda iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
+Hoy, 30 de noviembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la tercera iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
 
 ## Captura de Requisitos
 
