@@ -20,7 +20,7 @@ Una vez realizado el análisis de los requisitos capturados, producimos el sigui
 
 Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incremental pues incluye también aquellos artefactos creados en las iteraciones 1, 2 y 3, necesarios para el desarrollo de nuestro proyecto:
 
-![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/photo_2016-12-05_17-27-34.jpg)
+![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/photo_2016-12-05_17-47-10.jpg)
 
 ## Implementación
 
