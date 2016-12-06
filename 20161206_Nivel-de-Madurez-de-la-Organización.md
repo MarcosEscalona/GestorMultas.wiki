@@ -3,7 +3,7 @@ En la empresa se ha querido saber el nivel de madurez que alcanzamos. Para evalu
 ## Evaluación de la Madurez
 Para la evaluación de la madurez, se ha hecho una evaluación de los distintos procesos que sigue la empresa, consiguiendo en estos la superación o no de dicha evaluación. Para ello en las imágenes vendrá marcado con (S) satisface ó (NS) No Satisface.
 
-Para ello, se ha creado un cuestionario de evaluación siguiendo el modelo de referencia de procesos ISO / IEC 12207, 
+Para ello, se ha creado un cuestionario de evaluación siguiendo el modelo de referencia de procesos ISO / IEC 12207, que contiene las siguientes cuestiones:
 
 ####1.1 SIP - Software Implementation Progress####
 
@@ -163,6 +163,7 @@ Evaluación centrada en el inicio de la Empresa con fecha: 10/10/2016
 ![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/GraficoINICIAL.jpg?attachauth=ANoY7cpg2VrvsHtM2AotvZ6oHXNv1L39jCYfLxRoE1X4J7zdPUDrQaQAzjFpBBm_C3JWVGeT_OOb5gbFja3iRZU4CyVaiZmvv0DaEYvrVU8H1BUsP_vRTqnhjGywVaZRvP45Km_mDgO26E01cqyVez2AFyIDXStfb_zJNTROHIi4IceoHFIkfzbEScOID_3z7W0wd7EpqrlDMNowfvU6hSuG2wdIOAioBQ%3D%3D&attredirects=0)
 
 Nivel de Madurez obtenido: **0**
+Se considera que la empresa está en el nivel mencionado debido a que existen diversos procesos en los que el grado de cumplimiento es del 0%
 ### Evaluación Final
 Evaluación realizada con fecha: 6/12/2016
 
@@ -171,6 +172,7 @@ Evaluación realizada con fecha: 6/12/2016
 ![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/GraficoFINAL.jpg?attachauth=ANoY7cokr10GOegtxO-4IV69Z6_5WaIwbh8zpiXxlLwVdrQXV3IxJn_Vq3q_6Xu9rQqqD6zFbpcgayufqwFt0xDrHwqy_2L84Pq14OFPqMSL6Lsm7RZ4oevZIsp5pTEYHOWxoVlZdyU48UMfkBWRuVKs4VeY38qqpU9nYuo4A8GeRr6hdsRcmXR5HSQdIrfUfRTjTgP2zh1Hyh8XtTX_ZWAAB3fmYLIulg%3D%3D&attredirects=0)
 
 Nivel de Madurez obtenido: **1**
+Dejando al margen el proceso de auditoría, que aún permanece al 0%, los avances obtenidos en el resto de procesos permitiría, a nuestro juicio, pasar a un grado de madurez 1, condicionado al mencionado proceso de auditoría.
 
 A continuación se añade una comparativa de ambos niveles de madurez, inicial y final, de manera que se facilite ver el avance que ha obtenido la empresa.
 
