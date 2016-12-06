@@ -1,5 +1,5 @@
 # Nivel de Madurez de la Organización
-En la empresa se ha querido saber el nivel de madurez que alcanzamos. Para evaluar dicho nivel se ha hecho uso de una página proporcionada por ESI, S.A. (http://origin.esi.uclm.es/evaluacion/). 
+En la empresa se ha querido saber el nivel de madurez que alcanzamos. Para evaluar dicho nivel se ha hecho uso de una página proporcionada por la Escuela Superior de Informática de la Universidad de Castilla-La Mancha (http://origin.esi.uclm.es/evaluacion/). 
 ## Evaluación de la Madurez
 Para la evaluación de la madurez, se ha hecho una evaluación de los distintos procesos que sigue la empresa, consiguiendo en estos la superación o no de dicha evaluación. Para ello en las imágenes vendrá marcado con (S) satisface ó (NS) No Satisface.
 
