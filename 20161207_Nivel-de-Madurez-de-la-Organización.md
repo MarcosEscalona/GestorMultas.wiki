@@ -7,10 +7,10 @@ Para ello, se ha creado un cuestionario de evaluación siguiendo el modelo de re
 
 ####1.1 SIP - Software Implementation Progress####
 
-a) ¿Hay alguna estrategia de implementación?
-b) ¿Están definidas las tecnologías de implementación en el diseño?
-c) ¿Se han realizado iteraciones en el software?
-d) ¿Se empaquetan articulos software para su suministro?
+a) ¿Hay alguna estrategia de implementación?.
+b) ¿Están definidas las tecnologías de implementación en el diseño?.
+c) ¿Se han realizado iteraciones en el software?.
+d) ¿Se empaquetan articulos software para su suministro?.
 
 ####1.2 SRAP - Software Requirements Analysis Process####
 
