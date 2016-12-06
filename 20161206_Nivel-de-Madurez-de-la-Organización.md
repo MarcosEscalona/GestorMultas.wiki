@@ -5,7 +5,7 @@ Para la evaluación de la madurez, se ha hecho una evaluación de los distintos 
 
 Para ello, se ha creado un cuestionario de evaluación siguiendo el modelo de referencia de procesos ISO / IEC 12207, 
 
-###1.1 SIP - Software Implementation Progress###
+####1.1 SIP - Software Implementation Progress####
 
 a) ¿Hay alguna estrategia de implementación?
 b) ¿Están definidas las tecnologías de implementación en el diseño?
