@@ -10,7 +10,7 @@ Para ello, se ha creado un cuestionario de evaluación siguiendo el modelo de re
 ### Evaluación Inicial
 Evaluación centrada en el inicio de la Empresa con fecha: 10/10/2016
 
-[Nivel de Madurez Inicial](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/MadurezINICIAL.jpg?attachauth=ANoY7cp9e1V9ZrvV8Cv_5yoTpsmWaiRb7zmSmtoW7uAxQdyrhc-hfPTOr2PR0NijfA6QRV5utPoefm94Pg2_vCWJW-1VKqKUrne7nWbMT1G7Kpm7izlqt_96Tx1tDvBO6b--rDaaX7zQYRnpiNHq26NSFnv4zB5cOjTVGBNLVLJpg0HldRDRpaJ_ako_EAfVaekcAj7MS9LPUNz1upt-Z0v1lFGQY95nIg%3D%3D&attredirects=0)
+![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/MadurezINICIAL.jpg?attachauth=ANoY7cp9e1V9ZrvV8Cv_5yoTpsmWaiRb7zmSmtoW7uAxQdyrhc-hfPTOr2PR0NijfA6QRV5utPoefm94Pg2_vCWJW-1VKqKUrne7nWbMT1G7Kpm7izlqt_96Tx1tDvBO6b--rDaaX7zQYRnpiNHq26NSFnv4zB5cOjTVGBNLVLJpg0HldRDRpaJ_ako_EAfVaekcAj7MS9LPUNz1upt-Z0v1lFGQY95nIg%3D%3D&attredirects=0)
 
 [Gráfico cuestionario de madurez](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/GraficoINICIAL.jpg?attachauth=ANoY7cpg2VrvsHtM2AotvZ6oHXNv1L39jCYfLxRoE1X4J7zdPUDrQaQAzjFpBBm_C3JWVGeT_OOb5gbFja3iRZU4CyVaiZmvv0DaEYvrVU8H1BUsP_vRTqnhjGywVaZRvP45Km_mDgO26E01cqyVez2AFyIDXStfb_zJNTROHIi4IceoHFIkfzbEScOID_3z7W0wd7EpqrlDMNowfvU6hSuG2wdIOAioBQ%3D%3D&attredirects=0)
 
