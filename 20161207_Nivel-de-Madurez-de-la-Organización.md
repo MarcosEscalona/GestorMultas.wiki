@@ -167,8 +167,17 @@ Se considera que la empresa está en el nivel mencionado debido a que existen di
 
 ### Listado de mejoras a implementar
 
--
-
+- Definir la Especificación de Requisitos como factor clave en el desarrollo del proyecto.
+- Definición de la Arquitectura Base del sistema.
+- Definición de los componentes e interfaces que formarán el sistema.
+- Establecimiento de un proceso de verificación del desarrollo software.
+- Desarrollo del proceso de integración software en la iteración N.
+- Producción de la documentación relativa al proyecto según la ISO 12207.
+- Gestión de la Configuración Software según la IEEE 828.
+- Establecimiento y desarrollo de la estrategia de Calidad según la norma ISO 25010.
+- Registro de problemas en base a la notación Semver (modificando el patch).
+- En la medida de lo posible, producción de artefactos potencialmente reutilizables.
+- Definición del dominio de actuación.
 
 ### Evaluación Final
 Evaluación realizada con fecha: 6/12/2016
