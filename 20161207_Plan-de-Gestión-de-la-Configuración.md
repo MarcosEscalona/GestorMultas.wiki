@@ -25,32 +25,33 @@ Haremos uso del PUD (Proceso Unificado de Desarrollo) el cual nos indica las dis
 3. Construcción: Capacidad Operacional Inicial.
 4. Transición: Nos proporciona la versión beta del producto, además en esta fase se realiza la entrega del producto.
 
-###Responsabilidades### 
+###Responsabilidades###
 
 Las responsabilidades han sido distribuidas de la siguiente manera para cada uno de los miembros de la empresa:
-1.	Marcos Escalona Arroyo => Responsable del PGC
-2.	Jesús Manuel González Sanjosé => Elaboración del PGC 
-3.	Josué Gutiérrez Duran => Supervisión del PGC
-4.	Carlos López Nieto => Mantenimiento del PGC
 
-4.Identificacion de la configuración
-•	Elementos de la configuración:
+1. Marcos Escalona Arroyo => Responsable del PGC
+2. Jesús Manuel González Sanjosé => Elaboración del PGC 
+3. Josué Gutiérrez Duran => Supervisión del PGC
+4. Carlos López Nieto => Mantenimiento del PGC
 
-1.	Ejecutables
-2.	Código Fuente
-3.	Modelos de datos
-4.	Modelos de procesos
-5.	Especificaciones de requisitos
-6.	Pruebas
+##3. Identificacion de la configuración##
 
-5.Identificacion de las versiones
-Para el caso concreto de la identificación de versiones, utilizaremos la técnica de “Semanting Versioning”, aplicando un único identificador de versión a cada componente en cada momento determinado
-(desarrollo, liberación de versión beta, reléase…), siguiendo el patrón establecido por SEMVER
-(MAJOR.MINOR.PATCH). Cada cambio en cualquiera de los componentes será adecuadamente
-subido a un repositorio del proyecto situado en la “nube” (GitHub, Bitbucket…) y
+###Elementos de la configuración:###
+
+1. Ejecutables
+2. Código Fuente
+3. Modelos de datos
+4. Modelos de procesos
+5. Especificaciones de requisitos
+6. Pruebas
+
+##4.Identificacion de las versiones##
+
+Para el caso concreto de la identificación de versiones, utilizaremos la técnica de “Semanting Versioning”, aplicando un único identificador de versión a cada componente en cada momento determinado (desarrollo, liberación de versión beta, reléase…), siguiendo el patrón establecido por SEMVER (MAJOR.MINOR.PATCH). Cada cambio en cualquiera de los componentes será adecuadamente subido a un repositorio del proyecto situado en la “nube” (GitHub, Bitbucket…) y
 adecuadamente documentados los cambios acaecidos.
 
-6.Politicas Aplicables
-•	Política de documentación: Para la documentación de nuestro sistema seguimos el estándar de ISO 12207
-•	Política de Protección de Datos: Tenemos en cuenta la LOPD a la hora del tratamiento de los datos de cada uno de los vehículos, conductores, propietarios…
-•	Política de Almacenamiento Software: Para el almacenamiento del software usaremos el servidor que tenemos en las instalaciones de nuestra empresa
+##5.Politicas Aplicables##
+
+• Política de documentación: Para la documentación de nuestro sistema seguimos el estándar de ISO 12207
+• Política de Protección de Datos: Tenemos en cuenta la LOPD a la hora del tratamiento de los datos de cada uno de los vehículos, conductores, propietarios…
+• Política de Almacenamiento Software: Para el almacenamiento del software usaremos el servidor que tenemos en las instalaciones de nuestra empresa
