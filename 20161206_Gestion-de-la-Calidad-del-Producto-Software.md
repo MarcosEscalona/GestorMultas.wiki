@@ -16,5 +16,7 @@ Dentro del producto que estamos desarrollando y atendiendo a la norma ISO 25010,
 
 Además de cuidar todas estas características, debemos tener muy presente que es necesario mantener un equilibrio coste/calidad, pues el esfuerzo por el aseguramiento de un nivel de calidad lo más alto posible no debe comprometer el coste del proyecto. Por otra parte, el sistema de gestión de calidad implantado en el proceso de desarrollo de nuestro software estará muy presente en cada cambio de iteración, para evitar fallos o deficiencias que nos obliguen a retroceder en la planificación del proyecto, con la consiguiente pérdida de recursos y tiempo.
 
+Para tratar de satisfacer todos y cada uno de los requisitos de calidad que consideramos críticos en nuestro proyecto, realizaremos las siguientes acciones:
 
+- 
 
