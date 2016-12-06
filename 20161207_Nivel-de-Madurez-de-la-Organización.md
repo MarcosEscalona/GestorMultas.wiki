@@ -164,6 +164,12 @@ Evaluación centrada en el inicio de la Empresa con fecha: 10/10/2016
 
 Nivel de Madurez obtenido: **0**
 Se considera que la empresa está en el nivel mencionado debido a que existen diversos procesos en los que el grado de cumplimiento es del 0%
+
+### Listado de mejoras a implementar
+
+-
+
+
 ### Evaluación Final
 Evaluación realizada con fecha: 6/12/2016
 
