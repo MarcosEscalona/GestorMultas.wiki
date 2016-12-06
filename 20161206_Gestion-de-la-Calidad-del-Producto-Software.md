@@ -1,8 +1,8 @@
 # Gestión de la Calidad del Producto Software: Quality by Design
 
-Hoy, 05 de diciembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la cuarta iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
+Dentro del producto que estamos desarrollando, identificamos las siguientes características de calidad como aquellas que queremos sean satisfechas:
 
-## Captura de Requisitos
+### Captura de Requisitos
 
 En esta cuarta iteración se va a satisfacer el RF4, consistente en posibilitar el cambio de propietario de un vehículo
 
