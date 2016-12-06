@@ -18,5 +18,11 @@ Además de cuidar todas estas características, debemos tener muy presente que e
 
 Para tratar de satisfacer todos y cada uno de los requisitos de calidad que consideramos críticos en nuestro proyecto, realizaremos las siguientes acciones:
 
-- 
+- Tratar de entender las necesidades del cliente en todo momento, para así poder ofrecerle los estándares más elevados de calidad.
+
+- Desarrollar el producto ateniendo a criterios de eficacia.
+
+- Observar constantemente todas y cada una de las características antes mencionadas en el proceso de desarrollo.
+
+
 
