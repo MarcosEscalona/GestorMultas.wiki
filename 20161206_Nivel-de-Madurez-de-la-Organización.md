@@ -9,7 +9,7 @@ Cuestionario de Madurez
 
 Modelo de Referencia: ISO / IEC 12207
 
-1.1 SIP - Software Implementation Progress
+###1.1 SIP - Software Implementation Progress###
 
 a) ¿Hay alguna estrategia de implementación?
 b) ¿Están definidas las tecnologías de implementación en el diseño?
