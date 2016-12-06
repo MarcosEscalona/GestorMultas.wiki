@@ -134,7 +134,7 @@ e) ¿Se especifican los activos pertenecientes al dominio?
 f) Los activos pertenecientes al dominio, ¿se adquieren o se desarrollan? ¿se mantienen a lo largo del ciclo de vida?
 g) ¿Los modelos y arquitecturas de dominio se mantienen a lo largo del ciclo de vida?
 
-####3.2. RAMP - Reuse Asset Management Process#### 
+####3.2. RAMP - Reuse Asset Management Process####
 
 a) ¿Se ha documentado una estrategia de gestión de activos?
 b) ¿Se ha establecido un esquema de clasificación?
