@@ -1,24 +1,32 @@
-Plan de gestión de configuración
-1.Introduccion
-•	Objetivo
+#Plan de gestión de configuración#
+
+##1.Introduccion##
+
+###Objetivo###
+
 Usamos el estándar IEEE 828, que nos asentará las bases que nos permitan proteger la integridad del producto durante todo su ciclo de vida. El propósito, por tanto, consiste en la identificación de las características tanto funcionales como físicas de cada uno de los componentes, controlando los cambios de tal forma que estos queden registrados, así como su impacto en la implementación global del proyecto.
 	
-•	Alcance
-Usaremos el alcance para definir de forma clara y univoca el objetivo que se persigue con el proyecto y cuya consecución marcará la finalización con éxito de este. Para ello: 
-1.	Identificamos las diferentes iteraciones que llevaremos a cabo en cada una de las fases del ciclo de vida.
-2.	Se llevarán a cabo la documentación correspondiente de cada una de las iteraciones con la realización de cada una de ellas.
-3.	Al concluir cada iteración esta será presentada al cliente, que dará una valoración y determinara si es necesario realizar algún cambio.
-4.	Finalmente, y con la aprobación del cliente, se realizarán las pruebas pertinentes para verificar el correcto funcionamiento de cada iteración.
-	
-2.Administracion
-•	Organización
-Haremos uso del PUD (Proceso Unificado de Desarrollo) el cual nos indica las distintas fases por las que pasaran cada una de las iteraciones de nuestro proyecto:
-1.	Inicio: Nos proporciona los objetivos del ciclo de vida.
-2.	Elaboración: La arquitectura del sistema.
-3.	Construcción: Capacidad Operacional Inicial.
-4.	Transición: Nos proporciona la versión beta del producto, además en esta fase se realiza la entrega del producto.
+###Alcance###
 
-•	Responsabilidades
+Usaremos el alcance para definir de forma clara y univoca el objetivo que se persigue con el proyecto y cuya consecución marcará la finalización con éxito de este. Para ello: 
+
+1. Identificamos las diferentes iteraciones que llevaremos a cabo en cada una de las fases del ciclo de vida.
+2. Se llevarán a cabo la documentación correspondiente de cada una de las iteraciones con la realización de cada una de ellas.
+3. Al concluir cada iteración esta será presentada al cliente, que dará una valoración y determinara si es necesario realizar algún cambio.
+4. Finalmente, y con la aprobación del cliente, se realizarán las pruebas pertinentes para verificar el correcto funcionamiento de cada iteración.
+	
+##2.Administracion##
+
+###Organización###
+
+Haremos uso del PUD (Proceso Unificado de Desarrollo) el cual nos indica las distintas fases por las que pasaran cada una de las iteraciones de nuestro proyecto:
+1. Inicio: Nos proporciona los objetivos del ciclo de vida.
+2. Elaboración: La arquitectura del sistema.
+3. Construcción: Capacidad Operacional Inicial.
+4. Transición: Nos proporciona la versión beta del producto, además en esta fase se realiza la entrega del producto.
+
+###Responsabilidades### 
+
 Las responsabilidades han sido distribuidas de la siguiente manera para cada uno de los miembros de la empresa:
 1.	Marcos Escalona Arroyo => Responsable del PGC
 2.	Jesús Manuel González Sanjosé => Elaboración del PGC 
