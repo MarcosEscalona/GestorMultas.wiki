@@ -53,5 +53,7 @@ adecuadamente documentados los cambios acaecidos.
 ##5.Politicas Aplicables##
 
 • Política de documentación: Para la documentación de nuestro sistema seguimos el estándar de ISO 12207
+
 • Política de Protección de Datos: Tenemos en cuenta la LOPD a la hora del tratamiento de los datos de cada uno de los vehículos, conductores, propietarios…
+
 • Política de Almacenamiento Software: Para el almacenamiento del software usaremos el servidor que tenemos en las instalaciones de nuestra empresa
