@@ -1,4 +1,4 @@
-# Iteración 4: Cambio de Propietario de Vehículo
+# Gestión de la Calidad del Producto Software: Quality by Design
 
 Hoy, 05 de diciembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la cuarta iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
 
