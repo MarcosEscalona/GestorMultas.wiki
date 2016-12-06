@@ -1,7 +1,11 @@
 # Nivel de Madurez de la Empresa
-En la empresa se ha querido saber el nivel de madurez que alcanzamos. Para evaluar dicho nivel se ha hecho uso de una página proporcionada de la ESI (http://origin.esi.uclm.es/evaluacion/). 
+En la empresa se ha querido saber el nivel de madurez que alcanzamos. Para evaluar dicho nivel se ha hecho uso de una página proporcionada por la ESI (http://origin.esi.uclm.es/evaluacion/). 
 ## Evaluación de la Madurez
 Para la evaluación de la madurez, se ha hecho una evaluación de los distintos procesos que sigue la empresa, consiguiendo en estos la superación o no de dicha evaluación. Para ello en las imágenes vendrá marcado con (S) satisface ó (NS) No Satisface.
+
+Para ello, se ha creado un cuestionario de evaluación siguiendo el modelo de referencia de procesos ISO / IEC 12207, con el siguiente contenido:
+
+
 
 ### Evaluación Inicial
 Evaluación centrada en el inicio de la Empresa con fecha: 10/10/2016
