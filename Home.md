@@ -1,1 +1,1 @@
-A través de cada una de las entradas de la wiki puedes seguir todas y cada una de las fases de elaboración del proyecto
+###Cada una de las entradas de la presente WIKI, que se encuentran ordenadas cronológicamente por su fecha de creación (nomenclatura YYYYMMDD_Título), permiten seguir la evolución del proyecto como si de una agenda o diario del mismo se tratase.
