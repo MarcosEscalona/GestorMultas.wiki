@@ -3,7 +3,7 @@
 Se ha procedido, a fecha de hoy 08 de diciembre de 2016, a subir a GitHub el código correspondiente a la iteración N o final del proyecto "GestorMultas" encargado por la DGT. En el presente documento se dará cuenta de toda la documentación relativa a dicha implementación (quedando el testing pendiente por falta de conocimientos) y, en las próximas horas, se colgarán, en esta misma Wiki, los siguientes documentos:
 
 - Manual de Usuario de la aplicación.
-- Plan de Gestión de Calidad.
+- Gestión de la Calidad del Producto Software.
 - Plan de Gestión de la Configuración.
 - Cuestionarios de Nivel de Madurez Organizacional.
 
