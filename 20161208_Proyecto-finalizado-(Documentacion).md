@@ -23,7 +23,9 @@ Una vez realizado el análisis de los requisitos capturados, producimos el sigui
 
 Nuestro diseño queda plasmado en el siguiente Diagrama de Clases:
 
-![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/photo_2016-12-08_21-16-07.jpg)
+![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/IteracionNCLASESRELACIONES.jpg)
+
+En el que pueden apreciarse las dependencias entre cada uno de los componentes.
 
 ## Implementación
 
