@@ -9,11 +9,13 @@ Se ha procedido, a fecha de hoy 08 de diciembre de 2016, a subir a GitHub el có
 
 ## Captura de Requisitos
 
+Según la captura de requisitos que se ha ido llevando a cabo, estos son los 4 requisitos que se han satisfecho, ordenados de prioridad más crítica (RF1) a menos crítica (RF4):
 
+![]()
 
 ## Análisis de Requisitos
 
-Una vez realizado el análisis de los requisitos capturados, producimos el siguiente diagrama de Casos de Uso general para todo el sistema
+Una vez realizado el análisis de los requisitos capturados, producimos el siguiente diagrama de Casos de Uso general para todo el sistema:
 
 ![]()
 
@@ -25,7 +27,9 @@ Nuestro diseño queda plasmado en el siguiente Diagrama de Clases:
 
 ## Implementación
 
-AQUI EXCEL CON VERSIONES, DIAGRAMAS CON SEPARACIÓN DE ITERACIONES
+Al tratarse de un proyecto realizado siguiendo el PUD, de tipo iterativo e incremental, en cada una de las iteraciones se ha ido satisfaciendo uno de los casos de uso, pues se ha establecido la relación de 1 requisito a 1 caso de uso y de 1 caso de uso a 1 iteración. Se ha utilizado MAVEN en Eclipse para llevar a cabo un proyecto multimódulo, y, además, se ha ido controlando con la notación SEMVER las distintas versiones que se iban produciendo de cada uno de los artefactos, subiendo las modificaciones a GitHub en forma de commits al final de cada iteración. En la siguiente tabla pueden verse las diferentes versiones que existen o han ido existiendo de cada clase JAVA:
+
+![]()
 
 ## Testing
 
