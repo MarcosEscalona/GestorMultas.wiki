@@ -7,6 +7,9 @@ Se ha procedido, a fecha de hoy 08 de diciembre de 2016, a subir a GitHub el có
 - Plan de Gestión de la Configuración.
 - Cuestionarios de Nivel de Madurez Organizacional.
 
+Si se adjunta, en este punto, el fichero Visual Paradigm con los diagramas que aparecen a lo largo de este documento:
+![FICHERO VISUAL PARADIGM](https://sites.google.com/site/spartsoftisoft/GestorMultas_Total.vpp)
+
 ## Captura de Requisitos
 
 Según la captura de requisitos que se ha ido llevando a cabo, estos son los 4 requisitos que se han satisfecho, ordenados de prioridad más crítica (RF1) a menos crítica (RF4):
