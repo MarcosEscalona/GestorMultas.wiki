@@ -29,7 +29,7 @@ Nuestro diseño queda plasmado en el siguiente Diagrama de Clases:
 
 Al tratarse de un proyecto realizado siguiendo el PUD, de tipo iterativo e incremental, en cada una de las iteraciones se ha ido satisfaciendo uno de los casos de uso, pues se ha establecido la relación de 1 requisito a 1 caso de uso y de 1 caso de uso a 1 iteración. Se ha utilizado MAVEN en Eclipse para llevar a cabo un proyecto multimódulo, y, además, se ha ido controlando con la notación SEMVER las distintas versiones que se iban produciendo de cada uno de los artefactos, subiendo las modificaciones a GitHub en forma de commits al final de cada iteración. En la siguiente tabla pueden verse las diferentes versiones que existen o han ido existiendo de cada clase JAVA:
 
-![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/photo_2016-12-08_21-16-12.jpg)
+![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/VersionesSW-1_mod.jpg)
 
 ## Testing
 
