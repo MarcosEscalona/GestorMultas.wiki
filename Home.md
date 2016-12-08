@@ -6,7 +6,7 @@ En las diferentes entradas de la WIKI encontraremos:
 - La agenda y planificación inicial del proyecto así como sus modificaciones, bien como parte de las actas de las reuniones, bien en entradas diferenciadas.
 - La documentación relativa a cada una de las iteraciones, con los diagramas Visual Paradigm incluidos.
 - La documentación de cierre del proyecto, con los diagramas Visual Paradigm incluidos.
-- El manual de usuario de la aplicación.
-- El Plan de Gestión de la Configuración.
-- El Nivel de Madurez Organizacional.
-- La gestión de la calidad del producto software
+- Manual de usuario de la aplicación.
+- Plan de Gestión de la Configuración.
+- Nivel de Madurez Organizacional.
+- Gestión de la calidad del producto software
