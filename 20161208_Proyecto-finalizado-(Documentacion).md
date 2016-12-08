@@ -1,34 +1,31 @@
-# Iteración 4: Cambio de Propietario de Vehículo
+# Iteración N: Cierre del Proyecto
 
-Hoy, 05 de diciembre de 2016, se ha procedido a subir al sitio del proyecto en GitHub el código correspondiente a la cuarta iteración del proyecto "GestorMultas" encargado por la DGT. En esta entrada de la Wiki puedes encontrar toda la documentación relativa a dicha iteración.
+Se ha procedido, a fecha de hoy 08 de diciembre de 2016, a subir a GitHub el código correspondiente a la iteración N o final del proyecto "GestorMultas" encargado por la DGT. En el presente documento se dará cuenta de toda la documentación relativa a dicha implementación (quedando el testing pendiente por falta de conocimientos) y, en las próximas horas, se colgarán, en esta misma Wiki, los siguientes documentos:
+
+- Manual de Usuario de la aplicación.
+- Plan de Gestión de Calidad.
+- Plan de Gestión de la Configuración.
+- Cuestionarios de Nivel de Madurez Organizacional.
 
 ## Captura de Requisitos
 
-En esta cuarta iteración se va a satisfacer el RF4, consistente en posibilitar el cambio de propietario de un vehículo
 
-Según la descripción del cliente, como parte de este requisito será necesario:
-
-- Que existan vehículos.
 
 ## Análisis de Requisitos
 
-Una vez realizado el análisis de los requisitos capturados, producimos el siguiente diagrama de Casos de Uso
+Una vez realizado el análisis de los requisitos capturados, producimos el siguiente diagrama de Casos de Uso general para todo el sistema
 
-![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/photo_2016-12-05_17-27-31.jpg)
+![]()
 
 ## Diseño
 
-Nuestro diseño queda plasmado en el siguiente Diagrama de Clases, diagrama incremental pues incluye también aquellos artefactos creados en las iteraciones 1, 2 y 3, necesarios para el desarrollo de nuestro proyecto:
+Nuestro diseño queda plasmado en el siguiente Diagrama de Clases:
 
-![](https://2ef5d229-a-62cb3a1a-s-sites.googlegroups.com/site/spartsoftisoft/photo_2016-12-05_17-47-10.jpg)
+![]()
 
 ## Implementación
 
-Para desarrollar la implementación de la iteración, actuamos de la siguiente manera en nuestro modelo multicapa incremental:
-
-- Actualizamos ConectorBBDD a la nueva versión 1.3.0
-- Creamos clase Dominio_CambioPropietarioVeh en la capa de Dominio.
-- Creamos clase Presentacion_CambioPropietario en la capa de Presentacion.
+AQUI EXCEL CON VERSIONES, DIAGRAMAS CON SEPARACIÓN DE ITERACIONES
 
 ## Testing
 
@@ -36,4 +33,4 @@ No se va a efectuar testing en este punto del proyecto por no estar aún cualifi
 
 # Conclusión
 
-Debido a la sobrecarga de trabajo que se viene soportando en la empresa, se realiza el commit con fecha 5 de diciembre, en lugar de realizarse, tal y como estaba previsto, el 28 de noviembre.
+Debido a la sobrecarga de trabajo que se viene soportando en la empresa, se ha realizado el commit del software en su conjunto el 8 de diciembre y se espera que se cierre definitivamente el proyecto mañana 9 de diciembre, fecha tope marcada por la DGT. La desviación respecto a la última planificación, que ya se viene sufriendo en las anteriores iteraciones, es debida a la muy elevada carga de trabajo que soporta la empresa en estos momentos.
