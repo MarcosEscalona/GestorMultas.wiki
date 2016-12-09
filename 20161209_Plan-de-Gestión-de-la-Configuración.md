@@ -56,4 +56,4 @@ adecuadamente documentados los cambios acaecidos.
 
 • Política de Protección de Datos: Tenemos en cuenta la LOPD a la hora del tratamiento de los datos de cada uno de los vehículos, conductores, propietarios…
 
-• Política de Almacenamiento Software: Para el almacenamiento del software usaremos el servidor que tenemos en las instalaciones de nuestra empresa
+• Política de Almacenamiento Software: Para el almacenamiento del software usaremos el servidor que tenemos en las instalaciones de nuestra empresa.
